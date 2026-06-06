@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+
+<body>
+    <main>
+    <h1>Enigmatic Video Playlist</h1>
+    <p>The enigmatic calls. It beckons by intriguing. It is quite undesired for we seek to know everything. Yet it is the very reason it is desired. Follow us in this enigmatic path</p>
+    <section>
+        <h2>Join me in death</h2>
+        <p>This is a remix of the original version performed by the Gregorian featuring Sarah Brightman</p>
+        <iframe 
+        height="300"
+        width="300"
+        src="https://www.youtube.com/watch?v=5WNE2ObuXGY&list=PLVBxO3o-avAeV_uKYJJRmm1PVq9JxiU_m&index=2"
+        title="To truly live, one must first die"
+        poster="https://en.wikipedia.org/wiki/Join_Me_in_Death#/media/File:Join_Me_in_Death.jpg"
+        ></iframe>
+    </section>
+
+  <section>
+        <h2>Maid of Orleans</h2>
+        <p>Uploaded on Youtube by 'Vampire on Cemetery. Hahaha, the name of the account gets me. Enjoy this beautiful piece from the Masters of Chant</p>
+        <iframe 
+        height="300"
+        width="300"
+        src="https://www.youtube.com/watch?v=dtu2h-BROHQ&list=PLVBxO3o-avAeV_uKYJJRmm1PVq9JxiU_m&index=4"
+        title="Chapter IV"
+        ></iframe>
+    </section>
+
+
+  <section>
+        <h2>Sadisfaction</h2>
+        <p>Then something to bring the wanderer back to life. Once in a lifetime</p>
+        <iframe 
+        height="300"
+        width="300"
+        src="https://www.youtube.com/watch?v=fi6TC0rlers&list=PLVBxO3o-avAeV_uKYJJRmm1PVq9JxiU_m&index=5"
+        title="Making love to my once in a lifetime"
+        ></iframe>
+    </section>
+    
+    </main>
+
+</body>
+
+</html>
